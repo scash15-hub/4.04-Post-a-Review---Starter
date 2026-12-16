@@ -91,7 +91,8 @@ form.addEventListener("submit", async function (event) {
     name: document.getElementById("review-name").value,
     menu_item: document.getElementById("review-item").value,
     rating: Number(document.getElementById("review-rating").value),
-    comment: document.getElementById("review-comment").value
+    comment: document.getElementById("review-comment").value,
+    approved: false
   };
   console.log(newReview);
   const response = await fetch(SUPABASE_URL + "/rest/v1/reviews", {
